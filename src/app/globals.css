@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0b0b0c;
+  --color-surface: #141416;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-foreground: #f4f4f5;
+  --color-muted: #8a8a93;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-pixel: var(--font-silkscreen), var(--font-jetbrains-mono), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0b0c;
+  color: #f4f4f5;
+}
+
+body {
+  background-color: #0b0b0c;
+  color: #f4f4f5;
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dot-matrix-banner {
+  background-color: #111113;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+::selection {
+  background-color: rgba(244, 244, 245, 0.18);
+  color: #f4f4f5;
+}
