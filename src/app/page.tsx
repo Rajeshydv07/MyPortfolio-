@@ -1,6 +1,5 @@
 import {
   ArrowUpRight,
-  FileText,
   Github,
   Linkedin,
   Mail,
@@ -313,15 +312,6 @@ export default function HomePage() {
             >
               <Phone className="h-3.5 w-3.5" />
               {portfolio.phone}
-            </a>
-            <a
-              href={portfolio.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-[#141416] px-3.5 py-2 text-xs text-[#8a8a93] hover:text-[#f4f4f5]"
-            >
-              <FileText className="h-3.5 w-3.5" />
-              Resume
             </a>
           </div>
 

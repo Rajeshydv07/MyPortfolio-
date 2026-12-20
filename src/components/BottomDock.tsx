@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Home, Briefcase, FolderGit2, FileText, Mail } from "lucide-react";
+import { Home, Briefcase, FolderGit2, Mail } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 
 type DockItem = {
@@ -16,13 +16,6 @@ const DOCK_ITEMS: DockItem[] = [
   { id: "home", label: "About", href: "#top", icon: Home },
   { id: "projects", label: "Projects", href: "#projects", icon: FolderGit2 },
   { id: "experience", label: "Experience", href: "#experience", icon: Briefcase },
-  {
-    id: "resume",
-    label: "Resume",
-    href: portfolio.resumeUrl,
-    icon: FileText,
-    external: true,
-  },
   {
     id: "contact",
     label: "Email",
