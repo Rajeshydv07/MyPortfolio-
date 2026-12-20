@@ -26,8 +26,9 @@ const DOCK_ITEMS: DockItem[] = [
   {
     id: "contact",
     label: "Email",
-    href: `mailto:${portfolio.email}`,
+    href: `https://mail.google.com/mail/?view=cm&fs=1&to=${portfolio.email}`,
     icon: Mail,
+    external: true,
   },
 ];
 

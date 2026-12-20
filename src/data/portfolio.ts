@@ -7,7 +7,7 @@
 export const GITHUB_USERNAME = "Rajeshydv07";
 
 export const portfolio = {
-  greeting: "Hola, I'm",
+  greeting: "Hey, I'm",
   name: "RAJESH YADAV",
   shortName: "Rajesh Yadav",
   initials: "RY",
@@ -23,7 +23,7 @@ export const portfolio = {
 
   about: {
     intro:
-      "Final-year B.Tech IT student at ABES Engineering College and Full Stack Developer Intern. I build practical web interfaces, Python automation, and AI workflows with LangChain and the Gemini API.",
+      "B.Tech IT student building AI/ML workflows and full-stack web apps. Currently interning as a Full Stack Developer, open to any role where I can solve real problems and ship.",
     bullets: [
       "Building responsive UIs and reusable web components right now at Accesco Living Pvt. Ltd.",
       "Focused on AI agent tooling, API integrations, automation, and open-source collaboration.",
@@ -44,7 +44,7 @@ export const portfolio = {
     },
     {
       label: "Email",
-      href: "mailto:rajesh.infooo@gmail.com",
+      href: "https://mail.google.com/mail/?view=cm&fs=1&to=rajesh.infooo@gmail.com",
       icon: "mail" as const,
     },
   ],
@@ -65,20 +65,37 @@ export const portfolio = {
 
   projects: [
     {
-      title: "Attendance Tracker & Email Reminder System",
+      title: "TradeFlow",
+      category: "FinTech · Full Stack",
+      status: "Live",
+      image: "/tradeflow.png",
       summary:
-        "Threshold-based automated email alerts for low attendance, real-time metrics dashboard, absence-distribution charts, and JSON-based credential login.",
-      tags: ["Python", "Streamlit", "Pandas", "Openpyxl", "SMTP"],
-      githubUrl: "https://github.com/Rajeshydv07",
-      liveUrl: "",
+        "Full-stack paper trading app for NSE stocks with ₹10,00,000 virtual cash, JWT auth & demo login, live-updating SVG charts, buy/sell order validation, P&L dashboard, watchlist, and top-10 leaderboard.",
+      tags: ["React", "Node.js", "Express", "MongoDB", "JWT", "Vite"],
+      githubUrl: "https://github.com/Rajeshydv07/TradeOn",
+      liveUrl: "https://trade-on-psi.vercel.app",
     },
     {
-      title: "TechNova Solutions",
+      title: "Attendance Tracker & Email Reminder System",
+      category: "Automation · Python",
+      status: "Live",
+      image: "/attendance-tracker.png",
       summary:
-        "Responsive corporate landing page with JS-validated form and zero layout breakage across Chrome, Firefox, and Safari.",
-      tags: ["HTML5", "CSS3", "JavaScript", "Git", "GitHub Pages"],
+        "Interactive Streamlit dashboard with Excel persistence, color-coded leave tables, grouped absence charts, staff login, and automated Gmail SMTP warning/critical email alerts.",
+      tags: ["Python", "Streamlit", "Pandas", "openpyxl", "SMTP"],
+      githubUrl: "https://github.com/Rajeshydv07/Attendance-Tracker",
+      liveUrl: "https://trackmyattendance.streamlit.app/",
+    },
+    {
+      title: "ResumeIQ — AI Resume Screening",
+      category: "AI / ML · NLP",
+      status: "Live",
+      image: "/resumeiq.png",
+      summary:
+        "End-to-end ML resume screening and candidate shortlisting platform (HCL Tech Career Shaper). Uses TF-IDF, tuned Logistic Regression (81.5% accuracy, 0.869 ROC-AUC), PDF/CSV upload, and skill-gap advisor.",
+      tags: ["Python", "Scikit-learn", "TF-IDF", "Streamlit", "Pandas", "Plotly"],
       githubUrl: "https://github.com/Rajeshydv07",
-      liveUrl: "",
+      liveUrl: "https://resumeiqr.streamlit.app/",
     },
   ],
 
