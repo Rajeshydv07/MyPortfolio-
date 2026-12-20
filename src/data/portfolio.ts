@@ -23,11 +23,12 @@ export const portfolio = {
 
   about: {
     intro:
-      "B.Tech IT student building AI/ML workflows and full-stack web apps. Currently interning as a Full Stack Developer, open to any role where I can solve real problems and ship.",
+      "B.Tech IT final-year student at ABES Engineering College who builds full-stack web apps and AI/ML projects. Currently interning as a Web Developer at Accesco Living, open to fresher SDE, AI/ML and Data Science roles.",
     bullets: [
-      "Building responsive UIs and reusable web components right now at Accesco Living Pvt. Ltd.",
-      "Focused on AI agent tooling, API integrations, automation, and open-source collaboration.",
-      "Solved 150+ DSA problems on LeetCode & CodeChef—always down to ship clean, dependable code.",
+      "Work: Building responsive UIs and reusable web components at Accesco Living Pvt. Ltd. Earlier, completed a Python internship at Pratinik Infotech.",
+      "Projects: Built MERN apps like TradeFlow (virtual stock trading) and TaskFlow (real-time Kanban with Socket.io), plus AI projects like CropGuard AI (multimodal crop doctor) and an AI Resume Screening and Shortlisting System.",
+      "Training: HCLTech Career Shaper program, where I worked on an ML project.",
+      "DSA: Solved 250+ problems on LeetCode and CodeChef in Python.",
     ],
   },
 
