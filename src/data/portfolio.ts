@@ -26,9 +26,9 @@ export const portfolio = {
       "B.Tech IT final-year student at ABES Engineering College who builds full-stack web apps and AI/ML projects. Currently interning as a Web Developer at Accesco Living, open to fresher SDE, AI/ML and Data Science roles.",
     bullets: [
       "Work: Building responsive UIs and reusable web components at Accesco Living Pvt. Ltd. Earlier, completed a Python internship at Pratinik Infotech.",
-      "Projects: Built MERN apps like TradeFlow (virtual stock trading) and TaskFlow (real-time Kanban with Socket.io), plus AI projects like CropGuard AI (multimodal crop doctor) and an AI Resume Screening and Shortlisting System.",
+      "Projects: Built TradeFlow (full-stack NSE paper trading app), an AI Resume Screening & Shortlisting System under HCLTech Career Shaper, and an automated Attendance Tracker & Email Reminder System.",
       "Training: HCLTech Career Shaper program, where I worked on an ML project.",
-      "DSA: Solved 250+ problems on LeetCode and CodeChef in Python.",
+      "DSA: Solved 250+ problems on LeetCode & CodeChef in Java and Python.",
     ],
   },
 
