@@ -17,8 +17,21 @@ const silkscreen = Silkscreen({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rajeshydv07.vercel.app"),
   title: `${portfolio.shortName} — ${portfolio.tagline}`,
   description: portfolio.about.intro,
+  openGraph: {
+    title: `${portfolio.shortName} — ${portfolio.tagline}`,
+    description: portfolio.about.intro,
+    url: "https://rajeshydv07.vercel.app",
+    siteName: portfolio.shortName,
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${portfolio.shortName} — ${portfolio.tagline}`,
+    description: portfolio.about.intro,
+  },
 };
 
 export default function RootLayout({
