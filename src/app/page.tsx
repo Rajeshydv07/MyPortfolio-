@@ -34,7 +34,7 @@ export default function HomePage() {
                 <img
                   src={portfolio.avatarUrl}
                   alt={portfolio.shortName}
-                  className="h-full w-full object-cover object-[50%_70%]"
+                  className="h-full w-full object-cover object-[50%_42%]"
                 />
               ) : (
                 portfolio.initials
